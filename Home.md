@@ -2,6 +2,8 @@ Welcome to the SRIP2019-Batch1 wiki!
 Student Name: Jayasai Kalyan Reddy Tummuru
 Mentor Name: Mr.Aditya , Ms. Sadhana
 Week of Internship:1
+
+
 Activities:
 Learnt and practiced HTML,CSS and designed a webpage. Practiced GitHub commands by creating a local repository and got familiar with GitHub.
 
